@@ -442,7 +442,7 @@ function renderStats(){
   $('sBest').textContent=best?fa(best.min)+' د':'—';
   $('sSess').textContent=fa(S.sess.length);
   var f=S.sess.reduce(function(a,b){return a+b.focus;},0),aw=S.sess.reduce(function(a,b){return a+b.away;},0);
-  $('sAcc').textContent=(f+aw>60000)?Math.round(100*f/(f+aw))+'%':'—';
+  $('sAcc').textContent=(f+aw>60)?Math.round(100*f/(f+aw))+'%':'—';
 }
 
 /* ---------- report ---------- */
@@ -450,7 +450,7 @@ function weekSess(){var t=Date.now()-7*864e5;return S.sess.filter(function(x){re
 function renderReport(){
   var ws=weekSess(),min=sumMin(ws);
   var f=ws.reduce(function(a,b){return a+b.focus;},0),aw=ws.reduce(function(a,b){return a+b.away;},0);
-  var acc=(f+aw>60000)?Math.round(100*f/(f+aw)):null;
+  var acc=(f+aw>60)?Math.round(100*f/(f+aw)):null;
   var per={};ws.forEach(function(x){per[x.sub]=(per[x.sub]||0)+x.min;});
   var arr=Object.keys(per).map(function(k){return [k,per[k]];}).sort(function(a,b){return b[1]-a[1];});
   $('rMin').textContent=fa(min);
@@ -469,7 +469,7 @@ function renderReport(){
 function reportText(){
   var ws=weekSess(),min=sumMin(ws);
   var f=ws.reduce(function(a,b){return a+b.focus;},0),aw=ws.reduce(function(a,b){return a+b.away;},0);
-  var acc=(f+aw>60000)?Math.round(100*f/(f+aw)):0;
+  var acc=(f+aw>60)?Math.round(100*f/(f+aw)):0;
   var per={};ws.forEach(function(x){per[x.sub]=(per[x.sub]||0)+x.min;});
   var arr=Object.keys(per).map(function(k){return k+' '+Math.round(per[k])+'د';}).join(' · ');
   return 'تقرير بسبس — آخر ٧ أيام\nمذاكرة حقيقية: '+min+' دقيقة\nدقة التركيز: '+acc+'%\nأيام ورا بعض: '+streak()+'\n'+(arr?'المواد: '+arr+'\n':'')+'التفاصيل على جهازي، مفيش حاجة اتبعتت لحد.';
@@ -502,7 +502,7 @@ function downloadCard(){
   x.fillText('آخر ٧ أيام — '+new Date().toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'}),W-70,175);
   var ws=weekSess(),min=sumMin(ws);
   var f=ws.reduce(function(a,b){return a+b.focus;},0),aw=ws.reduce(function(a,b){return a+b.away;},0);
-  var acc=(f+aw>60000)?Math.round(100*f/(f+aw)):0;
+  var acc=(f+aw>60)?Math.round(100*f/(f+aw)):0;
   var per={};ws.forEach(function(s){per[s.sub]=(per[s.sub]||0)+s.min;});
   var arr=Object.keys(per).map(function(k){return [k,per[k]];}).sort(function(a,b){return b[1]-a[1];});
   var cards=[['دقيقة مذاكرة',String(min)],['دقة التركيز',acc+'%'],['أيام ورا بعض',String(streak())],['أكتر مادة',arr.length?arr[0][0]:'—']];
