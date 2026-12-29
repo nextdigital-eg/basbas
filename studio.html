@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f766e">
+<title>استوديو الحكاية — كيت فيديو كرتون ٣٠ ثانية بالعربي</title>
+<meta name="description" content="اكتب فكرتك، وطلّع كيت كامل: سكريبت بالمصري، شيت شخصيات، ٤ لقطات ببرومبتات جاهزة، وهوك. مجاني ومن غير تسجيل.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1c1917;--muted:#78716c;--line:#e7ded0;--bg:#fdf8ef;--card:#fffdf8;--teal:#0f766e;--teal-d:#0b5d56;--amber:#f59e0b}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Kufi Arabic",sans-serif;line-height:1.65;font-size:16px;padding-bottom:40px}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:9;background:rgba(253,248,239,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hrow{display:flex;align-items:center;gap:10px;padding:10px 16px;max-width:760px;margin:0 auto}
+.brand{font-weight:800;font-size:19px}
+.hrow a{margin-inline-start:auto;font-size:13px;color:var(--teal-d);text-decoration:none;font-weight:700;border:1px solid var(--line);background:#fff;padding:7px 12px;border-radius:999px}
+h1{font-size:28px;line-height:1.3;margin:22px 0 6px;letter-spacing:-.4px}
+.lead{color:var(--muted);font-size:15.5px;margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:14px}
+label{display:block;font-weight:700;font-size:14.5px;margin:12px 0 5px}
+label span{font-weight:500;color:var(--muted);font-size:12.5px}
+input[type=text],textarea,select{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px;font-family:inherit;font-size:15px;background:#fff;color:var(--ink)}
+textarea{min-height:64px;resize:vertical}
+.row2{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:620px){.row2{grid-template-columns:1fr 1fr}}
+.btn{display:block;width:100%;border:0;border-radius:16px;padding:16px;font-size:17px;font-weight:800;font-family:inherit;background:var(--teal);color:#fff;cursor:pointer;margin-top:16px}
+.btn.small{width:auto;display:inline-block;padding:9px 14px;font-size:13.5px;margin:0;border-radius:10px}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+#out{display:none}
+.kit{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:14px}
+.kit h2{font-size:17px;margin:0 0 4px;display:flex;align-items:center;gap:8px}
+.kit .hint{font-size:12.5px;color:var(--muted);margin:0 0 10px}
+pre{white-space:pre-wrap;word-wrap:break-word;background:#f8f4ea;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:13.5px;line-height:1.6;margin:0;font-family:inherit}
+pre.ltr{direction:ltr;text-align:left;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px}
+.shot{border-top:1px dashed var(--line);padding-top:10px;margin-top:10px}
+.shot:first-of-type{border:0;padding-top:0;margin-top:0}
+.shot h3{margin:0 0 6px;font-size:15px}
+.shot .beat{font-size:14px;color:#57534e;margin:0 0 8px}
+.dlg{font-size:14.5px;background:#f0fdfa;border:1px solid #ccfbf1;border-radius:10px;padding:8px 10px;margin-bottom:8px;color:#0b5d56}
+.hook{font-size:19px;font-weight:800;background:#fff7e6;border:1px solid #f6e3b4;border-radius:14px;padding:14px;color:#7c4a03}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.cta{background:#0b5d56;color:#fff;border-radius:22px;padding:20px;text-align:center;margin:18px 0}
+.cta p{color:#d7f3ef;font-size:14.5px;margin:6px 0 14px}
+.cta a{display:inline-block;background:#fff;color:var(--teal-d);text-decoration:none;font-weight:800;padding:13px 22px;border-radius:14px;font-size:15.5px}
+.owner{background:#fff;border:1px dashed var(--line);border-radius:18px;padding:16px;margin-top:8px}
+.owner h2{font-size:16px;margin:0 0 6px}
+footer{text-align:center;font-size:12.5px;color:var(--muted);padding:18px 0}
+footer a{color:var(--teal-d)}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(16px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:13.5px;font-weight:600;opacity:0;transition:.22s;z-index:60;pointer-events:none}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+<header><div class="hrow"><div class="brand">🎬 استوديو الحكاية</div><a href="https://nextdigital-eg.github.io/basbas/">الرئيسية</a></div></header>
+<div class="wrap">
+  <h1>فكرة واحدة… وكيت فيديو كامل جاهز</h1>
+  <p class="lead">اكتب الفكرة و٣ تفاصيل، والاستوديو يطلّعلك: سكريبت ٤ لقطات بالمصري، شيت شخصيات، وبرومبت لكل لقطة جاهز تنسخه في Gemini وFlow — بنفس طريقة الجايد المجاني. من غير تسجيل ومن غير اشتراك.</p>
+
+  <div class="card" id="form">
+    <label>الفكرة في سطر <span>(اختياري — بيبقى أساس الهوك)</span></label>
+    <input type="text" id="idea" placeholder="مثال: عامل النظافة اللي كان بيجمع ورا الناس">
+    <div class="row2">
+      <div>
+        <label>مين البطل؟ <span>(وصف قصير)</span></label>
+        <input type="text" id="hero" placeholder="مثال: عامل نظافة اسمه عم صابر">
+      </div>
+      <div>
+        <label>إيه الظلم؟ <span>(اللي بيحصل في أول ٨ ثواني)</span></label>
+        <input type="text" id="wrong" placeholder="مثال: المدير بيخصم من مرتبه كل أسبوع">
+      </div>
+    </div>
+    <div class="row2">
+      <div>
+        <label>إيه اللي بيتكشف؟ <span>(القفلة)</span></label>
+        <input type="text" id="reveal" placeholder="مثال: هو اللي بيدفع مصاريف تعليم ابن المدير">
+      </div>
+      <div>
+        <label>المكان</label>
+        <input type="text" id="place" placeholder="مثال: جراج الشركة بالليل">
+      </div>
+    </div>
+    <div class="row2">
+      <div>
+        <label>شكل الشخصيات</label>
+        <select id="style">
+          <option value="people with vegetable heads">أشخاص برؤوس خضروات</option>
+          <option value="cute cartoon cats">قطط كرتون</option>
+          <option value="simple cartoon humans">ناس كرتون بسيطة</option>
+          <option value="cartoon animals">حيوانات كرتون</option>
+          <option value="objects with faces">حاجات ليها وشوش</option>
+        </select>
+      </div>
+      <div>
+        <label>النبرة</label>
+        <select id="tone">
+          <option value="دراما">دراما</option>
+          <option value="كوميدي">كوميدي</option>
+          <option value="تحفيزي">تحفيزي</option>
+          <option value="صدمة">صدمة</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn" id="go">طلّع الكيت</button>
+  </div>
+
+  <div id="out"></div>
+
+  <footer>استوديو الحكاية — أداة مجانية بالعربي. الطريقة من الجايد المجاني «فيديو كرتون بالذكاء الاصطناعي»، والأدوات كلها مجانية: ChatGPT أو Claude للسكريبت، Gemini للصور، Google Flow للفيديو، CapCut للمونتاج.</footer>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+(function(){
+"use strict";
+var $=function(i){return document.getElementById(i);};
+function val(i){return ($(i).value||'').trim();}
+function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+var toastT;
+function toast(m){var t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(function(){t.classList.remove('on');},2200);}
+
+/* --- Arabic -> Franco (تقريبي، للنطق في البرومبت) --- */
+var MAP={'ا':'a','أ':'a','إ':'e','آ':'aa','ب':'b','ت':'t','ث':'s','ج':'g','ح':'7','خ':'5','د':'d','ذ':'z','ر':'r','ز':'z','س':'s','ش':'sh','ص':'s','ض':'d','ط':'t','ظ':'z','ع':'3','غ':'gh','ف':'f','ق':'2','ك':'k','ل':'l','م':'m','ن':'n','ه':'h','ة':'a','و':'w','ؤ':'2','ي':'y','ئ':'2','ى':'a','ء':'2',' ':' ','؟':'?','،':',','!':'!'};
+var HARAK={'َ':'a','ُ':'o','ِ':'e','ّ':'','ْ':'','ً':'an','ٌ':'on','ٍ':'en'};
+function franco(s){
+  var out='';
+  for(var i=0;i<s.length;i++){
+    var c=s[i];
+    if(MAP[c]!==undefined){out+=MAP[c];}
+    else if(HARAK[c]!==undefined){out+=HARAK[c];}
+    else{out+=c;}
+  }
+  return out.replace(/\s+/g,' ').trim();
+}
+
+var PUNCH={
+  'دراما':'الحق مش بينسى… حتى لو الناس نسيت.',
+  'كوميدي':'وأنا اللي كنت فاكره بيضحك عليّا… طلع بيحاسب عليّا.',
+  'تحفيزي':'اللي بيعمل خير في السر، بيطلع في العلن غصب عنه.',
+  'صدمة':'وأنا اللي فاكره كان بياخد… كان بيدّي.'
+};
+
+function kit(){
+  var idea=val('idea'), hero=val('hero')||'البطل', wrong=val('wrong')||'حد ظلمه', reveal=val('reveal')||'حاجة محدش كان متوقعها', place=val('place')||'مكان بسيط', style=$('style').value, tone=$('tone').value;
+  var hook = idea ? (idea+' — وحدش عرف اللي حصل بعدها.') : (wrong.charAt(0)==='ا'? wrong : wrong)+' — وحدش عرف اللي حصل بعدها.';
+  var shots=[
+    {t:'اللقطة ١ — الهوك (٠–٨ ث)', beat:'نشوف الظلم بيحصل قدامنا: '+wrong+'. '+hero+' واقف بيستحمل، والناس حواليه ساكتة.', dlg:'الظالم: «ده اللي هتاخده وخلاص.»', cam:'زوم بطيء ناحية وش '+hero+'.', en:'The injustice happens in plain sight: '+wrong+'. '+hero+' stands still, taking it, while people around stay silent and look away.'},
+    {t:'اللقطة ٢ — التصعيد (٨–١٦ ث)', beat:'الموقف بيزيد سوء: نفس الحكاية بتتكرر، و'+hero+' بيبدأ يفقد الأمل.', dlg:hero+': «كل مرة… وأنا ساكت.» · الظالم: «ساكت أحسن.»', cam:'لقطة ثابتة، الشخصيتين في الكادر.', en:'The situation gets worse. The same thing happens again and '+hero+' begins to lose hope, shoulders dropping, eyes down.'},
+    {t:'اللقطة ٣ — التحول (١٦–٢٤ ث)', beat:'حاجة بتتكشف: '+reveal+'. الكادر بيسكت لحظة.', dlg:'شخص قريب: «استنى… انت عارف إن '+reveal+'؟»', cam:'قطع مفاجئ + زوم سريع على الوش.', en:'A reveal lands: '+reveal+'. The frame freezes for a beat, everyone turns to look.'},
+    {t:'اللقطة ٤ — القفلة (٢٤–٣٢ ث)', beat:'القفلة في نفس الفيديو: '+hero+' بيقف، والموقف بيتقلب. مفيش جزء تاني.', dlg:hero+': «'+PUNCH[tone]+'»', cam:'لقطة واسعة، '+hero+' في النص.', en:hero+' stands up. The situation flips. Final wide shot, '+hero+' centered, everyone else small in the background.'}
+  ];
+  var charPrompt='Character sheet, two panels side by side on a light grey background, clean flat 2D cartoon style, no text anywhere in the image.\n\nPanel 1 (left): front close-up of the face, eyes looking straight at the camera, neutral expression.\nPanel 2 (right): full body, front view, WITHOUT the head.\n\nCharacter: '+hero+' — '+style+'.\nOutfit: simple, same in every shot, readable at small size.\nPalette: warm, high contrast, works on a phone screen.\nNo shadows on the background, no props, no labels.';
+  var locPrompt='Empty location, no characters, no text.\n\nLocation: '+place+'.\nStyle: flat 2D cartoon, same palette as the characters, warm light.\nFraming: vertical 9:16, wide enough to place two characters in the foreground.\nKeep the background simple so the characters read clearly.';
+  var vp=shots.map(function(s,i){
+    var n=i+1;
+    return 'Shot '+n+' — 0-8 seconds, vertical 9:16\n'+
+      'References: character sheet for '+hero+' (image 1), location sheet for '+place+' (image 2).\n'+
+      'Composition: '+hero+' on the right of the frame, the other character on the left, background from image 2. Keep positions identical in every shot.\n'+
+      'Action: '+s.en+'\n'+
+      'Dialogue (Egyptian Arabic): '+s.dlg.replace(/^[^:]+:\s*/,'')+'\n'+
+      'Pronunciation: '+franco(s.dlg.replace(/^[^:]+:\s*/,''))+'\n'+
+      'Camera: one clear move only — '+s.cam.replace(/[.。]$/,'')+'.\n'+
+      'Audio: diegetic sound effects only, no music (music goes in the edit).\n'+
+      'Style: flat 2D cartoon, warm palette, sharp lines, no text on screen.';
+  });
+  var script=shots.map(function(s){return s.t+'\n'+s.beat+'\n'+s.dlg;}).join('\n\n');
+  return {idea:idea,hero:hero,wrong:wrong,reveal:reveal,place:place,tone:tone,style:style,hook:hook,shots:shots,script:script,charPrompt:charPrompt,locPrompt:locPrompt,vp:vp};
+}
+function copyBtn(label,txt){
+  var b=document.createElement('button');b.className='btn small ghost';b.textContent=label;
+  b.onclick=function(){copy(txt);};
+  return b;
+}
+function copy(txt){
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){toast('اتنسخ ✓');},function(){fb(txt);});}
+  else fb(txt);
+}
+function fb(txt){var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast('اتنسخ ✓');}catch(e){toast('حدّد النص وانسخه');}document.body.removeChild(ta);}
+
+function render(){
+  var k=kit();
+  var o=$('out');o.style.display='block';o.innerHTML='';
+  function block(title,hint,body,cls,tools){
+    var d=document.createElement('div');d.className='kit';
+    var h=document.createElement('h2');h.textContent=title;d.appendChild(h);
+    if(hint){var p=document.createElement('p');p.className='hint';p.textContent=hint;d.appendChild(p);}
+    var pre=document.createElement('pre');if(cls)pre.className=cls;pre.textContent=body;d.appendChild(pre);
+    if(tools){var t=document.createElement('div');t.className='tools';tools.forEach(function(x){t.appendChild(x);});d.appendChild(t);}
+    o.appendChild(d);return d;
+  }
+  // hook
+  var hk=document.createElement('div');hk.className='kit';
+  hk.innerHTML='<h2>الهوك — سطر واحد فوق الفيديو</h2><p class="hint">يظهر على الشاشة من أول ثانية، ومش بيتقال.</p><div class="hook">'+esc(k.hook)+'</div>';
+  var tk=document.createElement('div');tk.className='tools';tk.appendChild(copyBtn('انسخ الهوك',k.hook));hk.appendChild(tk);
+  o.appendChild(hk);
+
+  // script
+  var scr=k.shots.map(function(s){return s.t+'\n'+s.beat+'\n🎙 '+s.dlg;}).join('\n\n');
+  block('السكريبت — ٤ لقطات × ٨ ثواني','كل لقطة: اللي بيحصل + جملة حوار واحدة بالمصري.',scr,'',[copyBtn('انسخ السكريبت',scr)]);
+
+  // character sheet
+  block('شيت الشخصيات — الصقه في Gemini','شيت واحد للبطل، وبعده صورة المكان. راجع إن الوش واحد ومفيش كتابة في الصورة.',k.charPrompt,'ltr',[copyBtn('انسخ برومبت الشخصية',k.charPrompt),copyBtn('انسخ برومبت المكان',k.locPrompt)]);
+
+  // video prompts
+  var vpText=k.vp.join('\n\n----------\n\n');
+  var d=document.createElement('div');d.className='kit';
+  d.innerHTML='<h2>برومبتات الفيديو — Flow</h2><p class="hint">برومبت لكل لقطة. الصق الواحد، استنى الكليب، وبعدها اللي بعده.</p>';
+  k.vp.forEach(function(p,i){
+    var s=document.createElement('div');s.className='shot';
+    s.innerHTML='<h3>'+esc(k.shots[i].t)+'</h3><p class="beat">'+esc(k.shots[i].beat)+'</p><div class="dlg">🎙 '+esc(k.shots[i].dlg)+'</div>';
+    var pre=document.createElement('pre');pre.className='ltr';pre.textContent=p;s.appendChild(pre);
+    var t=document.createElement('div');t.className='tools';t.appendChild(copyBtn('انسخ برومبت اللقطة',p));s.appendChild(t);
+    d.appendChild(s);
+  });
+  var tall=document.createElement('div');tall.className='tools';tall.appendChild(copyBtn('انسخ الأربعة كلهم',vpText));
+  d.appendChild(tall);o.appendChild(d);
+
+  // checklist
+  var chk='١. اكتب السكريبت في ChatGPT أو Claude (النسخة المجانية كفاية) وعدّل الجمل على مزاجك.\n'+
+  '٢. ولّد شيت الشخصية في Gemini، وبعدها صورة المكان فاضي ٩:١٦.\n'+
+  '٣. في Flow: الصق برومبت اللقطة الأولى، ارفع الصورتين كمرجع، وولّد ٨ ثواني.\n'+
+  '٤. كرر لكل لقطة، ونفس ترتيب الشخصيات في الكادر.\n'+
+  '٥. CapCut: ركّب اللقطات الأربعة، حط الهوك فوق من أول ثانية، والموسيقى في المونتاج بس.\n'+
+  '٦. راجع قبل النشر: الوش واحد؟ مفيش كتابة في الصورة؟ الصوت واضح؟';
+  block('تشيك ليست التنفيذ','٦ خطوات من الفكرة للفيديو.',chk,'',[copyBtn('انسخ التشيك ليست',chk), (function(){var b=document.createElement('button');b.className='btn small';b.textContent='حمّل الكيت كله';b.onclick=function(){download(k);};return b;})()]);
+
+  o.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function download(k){
+  var txt='كيت فيديو كرتون — ٣٠ ثانية\n\nالهوك:\n'+k.hook+'\n\nالسكريبت:\n'+k.script+'\n\nشيت الشخصية (Gemini):\n'+k.charPrompt+'\n\nصورة المكان (Gemini):\n'+k.locPrompt+'\n\nبرومبتات الفيديو (Flow):\n'+k.vp.join('\n\n----------\n\n')+'\n\nالطريقة من الجايد المجاني: ChatGPT/Claude للسكريبت · Gemini للصور · Google Flow للفيديو · CapCut للمونتاج.\n';
+  var b=new Blob([txt],{type:'text/plain;charset=utf-8'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='story-kit.txt';document.body.appendChild(a);a.click();document.body.removeChild(a);
+  toast('نزل الكيت');
+}
+$('go').onclick=function(){
+  if(!val('hero')||!val('wrong')||!val('reveal')){toast('املا البطل والظلم والكشف الأول');return;}
+  render();
+};
+})();
+</script>
+</body>
+</html>
