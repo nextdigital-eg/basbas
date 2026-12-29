@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f766e">
+<title>بسبس — قط المذاكرة | 149 جنيه مرة واحدة، مفيش تجديد</title>
+<meta name="description" content="بسبس قط بيقعد على شاشتك يذاكر معاك: مؤقت، مهام، دقة تركيز حقيقية، وتقرير أسبوعي لولي الأمر. من المتصفح على أي جهاز، 149 جنيه مرة واحدة.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1c1917;--muted:#78716c;--line:#e7ded0;--bg:#fdf8ef;--card:#fffdf8;--teal:#0f766e;--teal-d:#0b5d56;--amber:#f59e0b}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink)}
+body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Kufi Arabic",sans-serif;line-height:1.7;font-size:17px}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;z-index:9;background:rgba(253,248,239,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hrow{display:flex;align-items:center;gap:10px;padding:11px 18px;max-width:680px;margin:0 auto}
+.brand{font-weight:800;font-size:20px;display:flex;align-items:center;gap:7px}
+.hbtn{margin-inline-start:auto;background:var(--teal);color:#fff;text-decoration:none;font-weight:800;font-size:14px;padding:9px 16px;border-radius:999px}
+.hero{padding:26px 0 10px;text-align:center}
+.hero h1{font-size:31px;line-height:1.25;margin:8px 0 10px;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;background:linear-gradient(180deg,transparent 62%,#fde68a 62%);padding:0 3px}
+.hero p{color:#57534e;font-size:16.5px;margin:0 auto 18px;max-width:34em}
+.cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-weight:800;font-size:17px;padding:15px 26px;border-radius:16px;border:0}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn small{display:block;font-size:12px;font-weight:600;opacity:.85;margin-top:2px}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+/* mockup */
+.mock{margin:22px auto 6px;max-width:330px;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:14px;box-shadow:0 18px 40px -22px rgba(28,25,23,.35)}
+.mock .top{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:var(--muted)}
+.mock .cat{display:flex;justify-content:center;margin:2px 0 0}
+.mock .cat svg{width:120px;height:120px}
+.mock .t{text-align:center;font-size:44px;font-weight:800;letter-spacing:-2px;line-height:1}
+.mock .m{text-align:center;font-size:12.5px;color:var(--muted);margin-bottom:8px}
+.mock .bar{height:7px;background:#eee7db;border-radius:99px;overflow:hidden;margin-bottom:10px}
+.mock .bar i{display:block;height:100%;width:62%;background:linear-gradient(90deg,var(--teal),#14b8a6)}
+.mock .btns{display:flex;gap:8px}
+.mock .btns div{flex:1;text-align:center;background:var(--teal);color:#fff;font-size:14px;font-weight:800;padding:11px;border-radius:13px}
+.mock .btns div.g{background:#fff;color:var(--ink);border:1px solid var(--line);flex:0 0 54px}
+section{padding:30px 0}
+h2{font-size:24px;line-height:1.3;margin:0 0 6px;letter-spacing:-.3px}
+.lead{color:var(--muted);font-size:15px;margin:0 0 18px}
+.grid{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:600px){.grid.two{grid-template-columns:1fr 1fr}.hero h1{font-size:38px}}
+.item{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.item b{display:block;font-size:16.5px;margin-bottom:3px}
+.item span{font-size:14.5px;color:#57534e}
+.item .ic{font-size:22px;line-height:1;margin-bottom:6px;display:block}
+table{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--card);border-radius:16px;overflow:hidden}
+th,td{padding:11px 10px;text-align:right;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f3ede1;font-size:13.5px}
+tr:last-child td{border-bottom:0}
+td.us{background:#f0fdfa;font-weight:700}
+.price{background:var(--card);border:2px solid var(--teal);border-radius:22px;padding:22px;text-align:center}
+.price .amt{font-size:52px;font-weight:800;letter-spacing:-2px;line-height:1;margin:6px 0 2px}
+.price .amt s{font-size:22px;color:var(--muted);font-weight:600;margin-inline-start:8px}
+.price ul{list-style:none;padding:0;margin:16px 0;text-align:right;font-size:15px}
+.price li{padding:7px 0;border-bottom:1px dashed var(--line)}
+.price li:last-child{border:0}
+.price li:before{content:"✓";color:var(--teal);font-weight:800;margin-inline-end:8px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{position:relative;padding-inline-start:44px;margin-bottom:14px;font-size:15.5px}
+.steps li:before{counter-increment:s;content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 15px;margin-bottom:9px}
+.faq summary{font-weight:700;cursor:pointer;font-size:15.5px}
+.faq p{margin:8px 0 0;font-size:14.5px;color:#57534e}
+.two-offer{background:#0b5d56;color:#fff;border-radius:22px;padding:22px}
+.two-offer h2{color:#fff}
+.two-offer p{color:#d7f3ef;font-size:15px;margin:0 0 14px}
+.two-offer .btn{background:#fff;color:var(--teal-d)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;text-align:center;font-size:13px;color:var(--muted)}
+footer a{color:var(--teal-d)}
+</style>
+</head>
+<body>
+<header><div class="hrow"><div class="brand">🐈 بسبس</div><a class="hbtn" href="app.html">جرّب مجانًا</a></div></header>
+
+<div class="wrap">
+<div class="hero">
+  <h1>قط بلدي بيقعد معاك<br><em>ويمسك عليك وقتك</em></h1>
+  <p>بسبس بيذاكر معاك في المتصفح: مؤقت، مهام، وعدّاد تركيز بيكشف لما تسيب الشاشة. وفي آخر الأسبوع بيطلعلك تقرير بالأرقام الحقيقية — تقدر تبعته لولي أمرك.</p>
+  <div class="cta">
+    <a class="btn" href="app.html">جرّب ٧ أيام مجانًا<small>من غير تحميل ومن غير كارت</small></a>
+  </div>
+  <div class="note">149 جنيه مرة واحدة · مفيش تجديد · شغال على الموبايل واللاب</div>
+
+  <div class="mock">
+    <div class="top"><span>🔥 ٦ أيام</span><span>بسبس</span></div>
+    <div class="cat">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <path d="M30 40 L26 16 L48 30 Z" fill="#d9a066"/><path d="M90 40 L94 16 L72 30 Z" fill="#d9a066"/>
+        <path d="M31 38 L29 24 L43 32 Z" fill="#f2b8b5"/><path d="M89 38 L91 24 L77 32 Z" fill="#f2b8b5"/>
+        <ellipse cx="60" cy="62" rx="36" ry="32" fill="#e8c39e"/>
+        <circle cx="46" cy="60" r="11" fill="none" stroke="#3f3f46" stroke-width="2.6"/>
+        <circle cx="74" cy="60" r="11" fill="none" stroke="#3f3f46" stroke-width="2.6"/>
+        <path d="M57 60h6" stroke="#3f3f46" stroke-width="2.6"/>
+        <circle cx="46" cy="60" r="3.4" fill="#1c1917"/><circle cx="74" cy="60" r="3.4" fill="#1c1917"/>
+        <path d="M57 70h6l-3 4z" fill="#e07a5f"/>
+        <path d="M60 74q-5 5-9 1M60 74q5 5 9 1" fill="none" stroke="#1c1917" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="t">24:10</div>
+    <div class="m">مذاكرة — فيزياء</div>
+    <div class="bar"><i></i></div>
+    <div class="btns"><div>وقّف مؤقت</div><div class="g">↺</div></div>
+  </div>
+</div>
+
+<section>
+  <h2>ليه بسبس أحسن من غيره</h2>
+  <p class="lead">مش لعبة مؤقتات تانية. الحاجات اللي بتفرق فعلًا:</p>
+  <div class="grid two">
+    <div class="item"><span class="ic">🌐</span><b>مفيش تحميل ومفيش متجر</b><span>بتفتحه من لينك على أي جهاز — موبايل، لاب، أو كمبيوتر المدرسة. مش محتاج ويندوز ولا أندرويد ولا مفتاح يوصلك بعد يوم.</span></div>
+    <div class="item"><span class="ic">⏳</span><b>بيحسب التركيز مش الوقت</b><span>لو سبت الشاشة ورجعت، بيسجّل الغياب في التقرير. الرقم اللي بتشوفه هو وقت قعدت فيه فعلًا.</span></div>
+    <div class="item"><span class="ic">📤</span><b>تقرير يتبعت لولي الأمر</b><span>كارت بالأرقام + نص جاهز لواتساب. الطالب اللي بيتحاسب بيعمل أكتر من الطالب اللي بيوعد نفسه.</span></div>
+    <div class="item"><span class="ic">🇪🇬</span><b>عربي من الأول</b><span>الواجهة والتقرير والرسايل بالمصري، مش ترجمة على تطبيق إنجليزي.</span></div>
+    <div class="item"><span class="ic">💸</span><b>مرة واحدة ومفيش تجديد</b><span>149 جنيه وبس. مفيش اشتراك سنوي بيسحب منك كل سنة عشان تفتكر إنك بتذاكر.</span></div>
+    <div class="item"><span class="ic">🔒</span><b>بياناتك على جهازك</b><span>مفيش حساب، مفيش سيرفر، مفيش ميكروفون. مهامك وجلساتك متخزنة في متصفحك انت.</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>الأسعار في السوق — بالورقة والقلم</h2>
+  <p class="lead">شفنا اللي موجود وحددنا السعر تحته. الأسعار دي من مواقعهم يوم ٢٩ ديسمبر ٢٠٢٦.</p>
+  <table>
+    <tr><th>التطبيق</th><th>السعر</th><th>بيشتغل فين</th></tr>
+    <tr><td class="us">بسبس</td><td class="us">149 ج.م مرة واحدة</td><td class="us">أي متصفح — موبايل ولاب</td></tr>
+    <tr><td>DeskDog</td><td>399 ج.م/سنة (عرض، الأصل 599) · 99 ج.م/شهر</td><td>ويندوز وأندرويد · مفتاح على الإيميل</td></tr>
+    <tr><td>Forest</td><td>5.99$ شهريًا أو 35.99$ سنويًا</td><td>iOS وأندرويد بس</td></tr>
+    <tr><td>Lilo</td><td>مجاني بميزات · Premium باشتراك</td><td>iOS وأندرويد بس</td></tr>
+  </table>
+  <p class="note">يعني سنة من Forest بتقرب من ١٫٨٠٠ جنيه، وسنة DeskDog ٣٩٩ جنيه. بسبس 149 وبس، ومش هتدفع تاني.</p>
+</section>
+
+<section>
+  <div class="price">
+    <div style="font-weight:800;color:var(--teal)">النسخة الكاملة</div>
+    <div class="amt">149 <span style="font-size:20px">جنيه</span><s>299</s></div>
+    <div class="note">دفعة واحدة · مفيش تجديد · تفعيل بكود فورًا</div>
+    <ul>
+      <li>المؤقت والمهام والاستراحات — من غير حدود</li>
+      <li>عدّاد دقة التركيز وكشف الغياب</li>
+      <li>تقرير أسبوعي: صورة + نص جاهز لواتساب</li>
+      <li>إحصائيات كل مادة وأطول سلسلة أيام</li>
+      <li>شغال على كل أجهزتك بنفس الكود</li>
+      <li>تحديثات مجانية</li>
+    </ul>
+    <a class="btn" href="https://wa.me/201041665487?text=%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A8%D8%B3%D8%A8%D8%B3+%E2%80%94+%D9%82%D8%B7+%D8%A7%D9%84%D9%85%D8%B0%D8%A7%D9%83%D8%B1%D8%A9+%F0%9F%90%88%0A%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83+%D8%B3%D9%86%D8%A9%D8%9F+%D9%84%D8%A3.+%D8%AF%D9%81%D8%B9%D8%A9+%D9%88%D8%A7%D8%AD%D8%AF%D8%A9+149+%D8%AC%D9%86%D9%8A%D9%87+%D9%88%D8%A8%D8%B3.">اطلبه على واتساب</a>
+    <div class="note">أو جرّبه الأول: <a href="app.html" style="color:var(--teal-d)">النسخة التجريبية ٧ أيام</a></div>
+  </div>
+</section>
+
+<section>
+  <h2>إزاي بتوصلك؟</h2>
+  <ol class="steps">
+    <li>تبعت رسالة على واتساب وتقول «عايز بسبس».</li>
+    <li>تدفع 149 جنيه انستاباي أو فودافون كاش.</li>
+    <li>يوصلك كود التفعيل على نفس المحادثة في دقايق، تدخله مرة واحدة على جهازك.</li>
+    <li>تفتح اللينك من أي جهاز تاني وتحط نفس الكود.</li>
+  </ol>
+</section>
+
+<section>
+  <div class="two-offer">
+    <h2>للمراكز والدروس والمدرسين</h2>
+    <p>نسخة باسم مركزك: لوجو المركز، وموادكم، وتقرير بيطلع باسم المركز ورقم واتسابكم — كل طالب يبعتلك تقريره. 750 جنيه مرة واحدة للمركز، من غير حد أقصى لعدد الطلبة.</p>
+    <a class="btn" href="https://wa.me/201041665487?text=%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A8%D8%B3%D8%A8%D8%B3+%E2%80%94+%D9%82%D8%B7+%D8%A7%D9%84%D9%85%D8%B0%D8%A7%D9%83%D8%B1%D8%A9+%F0%9F%90%88%0A%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83+%D8%B3%D9%86%D8%A9%D8%9F+%D9%84%D8%A3.+%D8%AF%D9%81%D8%B9%D8%A9+%D9%88%D8%A7%D8%AD%D8%AF%D8%A9+149+%D8%AC%D9%86%D9%8A%D9%87+%D9%88%D8%A8%D8%B3.">كلّمنا عن نسخة المركز</a>
+  </div>
+</section>
+
+<section class="faq">
+  <h2>أسئلة بتتكرر</h2>
+  <details><summary>محتاج أنزّل حاجة؟</summary><p>لأ. بتفتح لينك في المتصفح وبيشتغل. ولو حبيت تحطه على شاشة موبايلك زي التطبيقات، من قائمة المتصفح اختار «إضافة إلى الشاشة الرئيسية».</p></details>
+  <details><summary>بيشتغل من غير إنترنت؟</summary><p>بعد أول فتحة، الصفحة بتفضل متخزنة على جهازك وبتفتح من غير نت. الأرقام كلها على جهازك.</p></details>
+  <details><summary>البيانات بتروح فين؟</summary><p>على متصفح جهازك بس. مفيش حساب ومفيش سيرفر بيستقبل مهامك. لو مسحت بيانات المتصفح، بتمسح معاها.</p></details>
+  <details><summary>ينفع أكلمه بصوتي وأنا بذاكر؟</summary><p>لأ، وده مقصود. بسبس مش بيستخدم الميكروفون ولا الكاميرا. بتكتب مهامك بإيدك.</p></details>
+  <details><summary>إيه اللي بيحصل في النسخة التجريبية؟</summary><p>كل حاجة شغالة بالكامل ٧ أيام. الفرق الوحيد شريط صغير فوق، وإن تحميل صورة التقرير بيفتح شاشة التفعيل.</p></details>
+  <details><summary>الكود بيشتغل على كام جهاز؟</summary><p>على أجهزتك انت. بتدخله على كل جهاز مرة واحدة.</p></details>
+  <details><summary>لو مش عاجبني؟</summary><p>قولنا خلال ٧ أيام من التفعيل ونرجّعلك الفلوس.</p></details>
+</section>
+
+<footer>
+  بسبس — قط المذاكرة 🐈 · <a href="app.html">جرّب النسخة التجريبية</a><br>
+  الأسعار المقارنة: <a href="https://osamaelsawwah.com/ar/deskdog/">DeskDog</a> · <a href="https://nurrow.app/forest-app-pricing">Forest</a> · <a href="https://lilostudytimer.com/ar/">Lilo</a> — اتشيكت ٢٩ ديسمبر ٢٠٢٦.
+</footer>
+</div>
+</body>
+</html>
