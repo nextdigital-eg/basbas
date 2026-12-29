@@ -53,7 +53,7 @@ footer a{color:var(--teal-d)}
 </style>
 </head>
 <body>
-<header><div class="hrow"><div class="brand">🎬 استوديو الحكاية</div><a href="https://nextdigital-eg.github.io/basbas/">الرئيسية</a></div></header>
+<header><div class="hrow"><div class="brand">🎬 استوديو الحكاية</div><span style="margin-inline-start:auto;font-size:12.5px;color:var(--muted)">مجاني · من غير تسجيل</span></div></header>
 <div class="wrap">
   <h1>فكرة واحدة… وكيت فيديو كامل جاهز</h1>
   <p class="lead">اكتب الفكرة و٣ تفاصيل، والاستوديو يطلّعلك: سكريبت ٤ لقطات بالمصري، شيت شخصيات، وبرومبت لكل لقطة جاهز تنسخه في Gemini وFlow — بنفس طريقة الجايد المجاني. من غير تسجيل ومن غير اشتراك.</p>
@@ -141,7 +141,7 @@ var PUNCH={
 };
 
 function kit(){
-  var idea=val('idea'), hero=val('hero')||'البطل', wrong=val('wrong')||'حد ظلمه', reveal=val('reveal')||'حاجة محدش كان متوقعها', place=val('place')||'مكان بسيط', style=$('style').value, tone=$('tone').value;
+  var idea=val('idea'), heroFull=val('hero')||'البطل', hero=heroFull.split(/[،,]/)[0].trim()||heroFull, wrong=val('wrong')||'حد ظلمه', reveal=val('reveal')||'حاجة محدش كان متوقعها', place=val('place')||'مكان بسيط', style=$('style').value, tone=$('tone').value;
   var hook = idea ? (idea+' — وحدش عرف اللي حصل بعدها.') : (wrong.charAt(0)==='ا'? wrong : wrong)+' — وحدش عرف اللي حصل بعدها.';
   var shots=[
     {t:'اللقطة ١ — الهوك (٠–٨ ث)', beat:'نشوف الظلم بيحصل قدامنا: '+wrong+'. '+hero+' واقف بيستحمل، والناس حواليه ساكتة.', dlg:'الظالم: «ده اللي هتاخده وخلاص.»', cam:'زوم بطيء ناحية وش '+hero+'.', en:'The injustice happens in plain sight: '+wrong+'. '+hero+' stands still, taking it, while people around stay silent and look away.'},
